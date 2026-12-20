@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Al publicar, convierta cada loc en una URL absoluta con el dominio real. No se inventó un dominio. -->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>index.html</loc></url>
+  <url><loc>nosotros.html</loc></url>
+  <url><loc>mision.html</loc></url>
+  <url><loc>servicios.html</loc></url>
+  <url><loc>metodologia.html</loc></url>
+  <url><loc>por-que-elegirnos.html</loc></url>
+  <url><loc>preguntas-frecuentes.html</loc></url>
+  <url><loc>contacto.html</loc></url>
+  <url><loc>politica-de-privacidad.html</loc></url>
+  <url><loc>terminos-y-condiciones.html</loc></url>
+  <url><loc>aviso-legal.html</loc></url>
+</urlset>

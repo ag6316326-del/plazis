@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# Al publicar, indique la URL absoluta del sitemap con el dominio real.
+Sitemap: sitemap.xml
